@@ -237,17 +237,6 @@ A safety-focused application designed around emergency assistance, SOS alerts, G
 
 `React Native` `Python` `Android`
 
----
-
-### 💻 Data Structures & Algorithms
-
-Programming assignments and implementations covering important concepts in **Data Structures and Algorithms**.
-
-**Technology:**
-
-`C++`
-
----
 
 ## 📚 Currently Learning
 
@@ -271,74 +260,7 @@ Programming assignments and implementations covering important concepts in **Dat
    █████████░░░░░░░░░░░░░  Practicing
 ```
 
-> These indicators represent my **current learning focus**, not professional proficiency.
 
----
-
-## 🧪 Machine Learning Concepts I'm Studying
-
-* 📌 Data preprocessing
-* 📌 Handling missing data
-* 📌 Feature scaling
-* 📌 Feature engineering
-* 📌 Exploratory Data Analysis
-* 📌 Train / validation / test datasets
-* 📌 Regression
-* 📌 Classification
-* 📌 Clustering
-* 📌 Model evaluation
-* 📌 Overfitting & underfitting
-* 📌 Regularization
-* 📌 Basic hyperparameter tuning
-
----
-
-## 🧠 Deep Learning Concepts I'm Studying
-
-* Neural Networks
-* Neurons and layers
-* Activation functions
-* Loss functions
-* Gradient Descent
-* Backpropagation
-* Model training
-* Epochs and batches
-* Overfitting
-* Regularization
-* Model evaluation
-
----
-
-## 📊 Data Science Concepts I'm Exploring
-
-* Data collection
-* Data cleaning
-* Exploratory Data Analysis
-* Data preprocessing
-* Statistical concepts
-* Data visualization
-* Feature analysis
-* Correlation analysis
-* Dataset preparation
-* Basic predictive modelling
-
----
-
-## 🎯 My 2026 Learning Goals
-
-* 🐍 Strengthen Python programming
-* 📊 Build stronger Data Science fundamentals
-* 🤖 Understand Machine Learning algorithms properly
-* 🧠 Learn Deep Learning step by step
-* 🔍 Explore Explainable AI
-* 📈 Work with real-world datasets
-* 🚀 Build more ML/AI projects
-* 💻 Improve Data Structures & Algorithms
-* 🌎 Explore open-source contributions
-
----
-
-## 📈 GitHub Statistics
 
 <div align="center">
 
@@ -364,10 +286,6 @@ Programming assignments and implementations covering important concepts in **Dat
 
 ---
 
-## 💡 What I Believe
-
-> **"You don't need to know everything to start building.
-> Build, learn from mistakes, understand the concepts, and improve."**
 
 ---
 
